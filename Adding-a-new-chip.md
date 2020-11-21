@@ -4,7 +4,7 @@ So, you have a shiny new samd11, samd21, samd51, or same5x but the specific chip
 A peripheral access crate, or PAC, is the low(ish)-level interface for changing values in peripheral registers. It's for twiddling bits, essentially. The hardware abstraction layer (HAL), builds up a more user-friendly interface on top, and everything in the HAL is built on top of the PAC. So you need a PAC. You might think it would be a lot of work to build up a whole crate for accessing every register in a chip, but in the Embedded Rust world, we're quite lucky to have a tool known as svd2rust, which generates the PAC for us from an SVD file. Download Atmel/Microchip's device support pack (http://packs.download.atmel.com/), rename the .atpack to .zip to open, extract the svd you need, and place it in the svd directory. Create a directory for the new PAC with the chip name (`pac/CHIP_NAME`), give it a `pac/CHIP_NAME/Cargo.toml` similar to the ones in the other PACs, but with the name replaced, add the chip name to the `update.sh` bash script, where it says `for chip in`, and run the script.
  
 ## Adding the PAC to the HAL
-Open up `hal/Cargo.toml` in your favourite editor, and add a new dependency section and feature like the ones below, with your chip name instead of `atsamd51j19a`:
+Open up `hal/Cargo.toml` in your favourite editor, and add a new dependency section and feature like the ones below, with your chip name instead of `atsamd51j`:
 ```
 [dependencies.atsamd51j]
 path = "../pac/atsamd51j"
@@ -13,7 +13,7 @@ optional = true
 ```
 ```
 [features]
-samd51j19a = ["atsamd51j"]
+samd51j19a = ["atsamd51j", "samd51", "min-samd51j"]
 samd51j19a-rt = ["atsamd51j", "atsamd51j/rt"]
 ```
 Note that you don't want to add a new [features] section, but add to the existing one.
