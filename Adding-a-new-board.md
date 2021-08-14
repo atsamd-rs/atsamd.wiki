@@ -39,7 +39,7 @@ cp -r ../metro_m4/.cargo .
 Follow the instructions in the main README of atsamd-rs/atsamd to build and flash your blinky. If it blinks, you're good to go.
 
 ## Adding your board to the build system
-Add your board to `.travis.yml` and `build-docs.py`
+Add your board to `crates.json`.
 
 ## Congratulations
 Woohoo! You did it. Don't forget to send us a PR so everyone can use your changes.
