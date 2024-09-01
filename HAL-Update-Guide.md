@@ -1,3 +1,32 @@
+## Unreleased
+### PAC updated to svd2rust 0.34.1
+
+* All peripherals are now lowercase. For example,
+```Rust
+let pins = bsp::Pins::new(peripherals.PORT);
+```
+becomes
+```Rust
+let pins = bsp::Pins::new(peripherals.port);
+```
+* All peripheral types now use PascalCase. For example, 
+```Rust
+use bsp::pac::DMAC;
+```
+becomes
+```Rust
+use bsp::pac::Dmac;
+```
+
+* All register accessors are now methods instead of struct members. For example,
+```Rust
+rtc.mode0().intflag.modify(|_, w| w.cmp0().set_bit());
+```
+becomes
+```Rust
+rtc.mode0().intflag().modify(|_, w| w.cmp0().set_bit());
+```
+
 ## v0.17
 ### usb-device updates
 The interface for supplying string descriptors has changed from:
