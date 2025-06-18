@@ -25,6 +25,7 @@ The project history represented in Git is a valuable resource, and part of that 
 
 * Summary line should fit in 50 characters, use the body for longer explanations when needed.
 * Use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) formatting.  We use automated tools to generate changelogs, based on the Git commit messages.
+* **Please mark breaking changes as such in commit messages** using the conventional commit nomenclature (ie, an exclamation mark).
 
 ### Longer-lived Feature Branches
 Work on bigger projects can often take a long time, meanwhile development continues in other areas.  So, it can become necessary to update a feature branch; Git allows multiple ways of accomplishing this goal, but rebase is preferred to keep a clean history in the feature branch.
