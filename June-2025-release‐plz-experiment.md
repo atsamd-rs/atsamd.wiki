@@ -55,3 +55,7 @@ Date:   Mon May 12 16:29:30 2025 -0400
 Question 1 is addressed by 24dc0cb76f6ee4808d0c8435ded49eb2d99c557e including an [issue](https://github.com/atsamd-rs/atsamd/issues/894) in the commit message summary line, and 8ec5982374207803e7fe45e038ab64b054b323af including a [different issue](https://github.com/atsamd-rs/atsamd/issues/895) in the commit message body.
 
 Question 2 is addressed by deb918e4e81c2aa414bfb652ca869476a5f40921 referencing `atsamd-hal` (the HAL crate name) and feea8a4150a7a581605587bf42b4bebedf4352bc referencing `hal` (saves 7 characters!).
+
+## Observations
+1. Issues #894 and #895 similarly show they were referenced in commits.
+2. The release-plz [generated PR](https://github.com/atsamd-rs/atsamd/pull/896) has a patch version bump for the HAL and no entry in its changelog.
