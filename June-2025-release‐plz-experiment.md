@@ -69,4 +69,4 @@ Question 2 is addressed by deb918e4e81c2aa414bfb652ca869476a5f40921 referencing 
 
 ## Conclusions
 1. Whether to reference an issue from the commit message summary line is a stylistic choice.
-2. More work is required on the release-plz questions.
+2. The experiment was inconclusive on the question of release-plz handling of the scope field.
