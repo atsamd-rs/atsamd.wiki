@@ -52,6 +52,8 @@ Date:   Mon May 12 16:29:30 2025 -0400
     PR https://github.com/atsamd-rs/atsamd/pull/875
 ```
 
+The commit messages were edited, and the merge to atsamd-rs/master was done, locally by ianrrees.
+
 Question 1 is addressed by 24dc0cb76f6ee4808d0c8435ded49eb2d99c557e including an [issue](https://github.com/atsamd-rs/atsamd/issues/894) in the commit message summary line, and 8ec5982374207803e7fe45e038ab64b054b323af including a [different issue](https://github.com/atsamd-rs/atsamd/issues/895) in the commit message body.
 
 Question 2 is addressed by deb918e4e81c2aa414bfb652ca869476a5f40921 referencing `atsamd-hal` (the HAL crate name) and feea8a4150a7a581605587bf42b4bebedf4352bc referencing `hal` (saves 7 characters!).
@@ -59,3 +61,12 @@ Question 2 is addressed by deb918e4e81c2aa414bfb652ca869476a5f40921 referencing 
 ## Observations
 1. Issues #894 and #895 similarly show they were referenced in commits.
 2. The release-plz [generated PR](https://github.com/atsamd-rs/atsamd/pull/896) has a patch version bump for the HAL and no entry in its changelog.
+3. In the GH view of the master branch commits, the issue referenced in the commit message summary line is rendered as a link.  References in the commit message body are also links:
+
+![image](https://github.com/user-attachments/assets/25aa0a4a-b073-4ee6-951a-e91e628d87fb)
+
+4. The original PR had to be manually closed; presumably that is just due to the master branch being updated from ianrrees' computer (using the regular Git CLI) rather than through the GitHub UI.  Might be worth trying the GitHub CLI in future experiments.
+
+## Conclusions
+1. Whether to reference an issue from the commit message summary line is a stylistic choice.
+2. More work is required on the release-plz questions.
